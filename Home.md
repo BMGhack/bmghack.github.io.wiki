@@ -68,4 +68,10 @@ workflow analysis - both internal
   could look at the HT, letters to the editors, public forums
   what are the pain points for people interacting with city services
 
+*2017.03.28 18:16:26
+parking and vehicles
+parking meters all take credit cards
+
+available parking spaces in garages and on street
+
 
