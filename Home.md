@@ -1,3 +1,7 @@
+Project Ideas List:
+
+Topics mentioned via previous sessions. May make sense to card sort / prioritize. 
+
 *2017.03.28 18:30:04
 
 Meeting held @ City Hall (https://nvite.com/BMGHack/d3c3)
