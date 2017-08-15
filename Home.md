@@ -1,4 +1,7 @@
 *2017.03.28 18:30:04
+
+Meeting held @ City Hall (https://nvite.com/BMGHack/d3c3)
+
 Ideas:
 
 - Data oriented
@@ -68,11 +71,51 @@ workflow analysis - both internal
   could look at the HT, letters to the editors, public forums
   what are the pain points for people interacting with city services
 
-*2017.03.28 18:16:26
-parking and vehicles
-parking meters all take credit cards
+- parking and vehicles
+  - available parking spaces in garages and on street
+  - parking meters all take credit cards
 
-available parking spaces in garages and on street
+From large pads of paper (may be duplicates of above list)
+
+Mapping 311 Data
+  - Look for patterns between unrelated data sets
+
+Engage with City to identify problems that the group can solve (work-flow analysis)
+  - Line Tracker
+  - Farmers Market Master Info (applications for expansion)
+
+Underserved analysis
+  - Path / demographics of population
+  - routes out of poverty
+  - efficiency analysis of current routes out
+
+Art Map
+Revamp Utilities Payment UI
+
+Real-time and/or aggregated traffic congestion probe (use Waze data?)
+
+SNAP app?
+
+Report Opiod OD?
+
+Visibility of data portal (https://data.bloomington.in.gov)
+
+Shelter availability (https://bloomington.in.gov/animal-shelter/animals)
+
+Calendar feed for all City meetings (Does this exist? https://calendar.google.com/calendar/embed?src=bloomington.in.gov_r7b1mkrme1r8uhl3b5amhb50bc@group.calendar.google.com&ctz=America/New_York via: https://bloomington.in.gov/boards/)
+
+Bloomington Data on data.world
+
+Engage with Data for Democracy
+
+Open Parking Spots
+  - (either image recognition or parking meter data)
+
+Data to publish
+
+Data to model
+  - Orange 3 - data mining in Python
+  - matplotlib - python
 
 
 *2017.02.21
