@@ -75,3 +75,7 @@ parking meters all take credit cards
 available parking spaces in garages and on street
 
 
+*2017.02.21
+
+Previously mentioned ideas available here:
+https://github.com/BMGhack/civic-hacking/blob/master/docs/minutes/2.21.17.md
